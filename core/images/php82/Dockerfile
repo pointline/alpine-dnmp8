@@ -1,10 +1,11 @@
-FROM php:8.2.33-fpm-alpine3.23
+FROM php:8.2.33-fpm-alpine3.19
+# FROM php:8.2.33-fpm-alpine3.23
 #FROM php:8.0.30-fpm-alpine
 LABEL author="peter@xulukun.cn"
 
 # 修改源文件
-RUN echo 'https://dl-cdn.alpinelinux.org/alpine/v3.21/main' > /etc/apk/repositories \
-    && echo 'https://dl-cdn.alpinelinux.org/alpine/v3.21/community' >> /etc/apk/repositories
+RUN echo 'https://dl-cdn.alpinelinux.org/alpine/v3.19/main' > /etc/apk/repositories \
+    && echo 'https://dl-cdn.alpinelinux.org/alpine/v3.19/community' >> /etc/apk/repositories
 
 # 安装 PHP 依赖
 
